@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',function(){setTimeout(function(){document.querySelectorAll('.alert').forEach(function(a){try{bootstrap.Alert.getOrCreateInstance(a).close()}catch(e){}})},6000);});
